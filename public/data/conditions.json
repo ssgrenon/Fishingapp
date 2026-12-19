@@ -4,7 +4,7 @@
     "lat": 33.9107,
     "lon": -78.1653
   },
-  "updated": "2026-12-19T08:34:27.157Z",
+  "updated": "2026-12-19T14:38:18.106Z",
   "isSample": false,
   "tide": {
     "station": "8659182",
@@ -61,11 +61,6 @@
     ],
     "next": [
       {
-        "type": "Low",
-        "time": "2026-12-19T13:56:00.000Z",
-        "heightFt": 0.6
-      },
-      {
         "type": "High",
         "time": "2026-12-19T19:45:00.000Z",
         "heightFt": 4.2
@@ -74,6 +69,11 @@
         "type": "Low",
         "time": "2026-12-20T02:07:00.000Z",
         "heightFt": 0
+      },
+      {
+        "type": "High",
+        "time": "2026-12-20T08:20:00.000Z",
+        "heightFt": 5
       }
     ],
     "thresholds": {
@@ -96,12 +96,12 @@
   "solunar": {
     "majors": [
       {
-        "start": "2026-12-19T11:54:00.157Z",
-        "end": "2026-12-19T13:54:00.157Z"
+        "start": "2026-12-19T11:54:00.106Z",
+        "end": "2026-12-19T13:54:00.106Z"
       },
       {
-        "start": "2026-12-20T00:24:00.157Z",
-        "end": "2026-12-20T02:24:00.157Z"
+        "start": "2026-12-20T00:24:00.106Z",
+        "end": "2026-12-20T02:24:00.106Z"
       }
     ],
     "minors": [
@@ -121,13 +121,13 @@
     "source": "NDBC SSBN7 Sunset Beach Nearshore Waves",
     "current": {
       "heightFt": 1.6,
-      "periodSec": 9,
+      "periodSec": 10,
       "direction": "SE",
       "chop": "Light",
-      "swellHeightFt": 1.6,
-      "swellPeriodSec": 7.85,
-      "swellDirection": "E",
-      "windWaveHeightFt": 0.1
+      "swellHeightFt": 2,
+      "swellPeriodSec": 8.6,
+      "swellDirection": "SE",
+      "windWaveHeightFt": 0.3
     },
     "thresholds": {
       "calmMaxFt": 2.1,
@@ -135,103 +135,103 @@
     },
     "next6h": [
       {
-        "label": "1am",
-        "heightFt": 2,
-        "periodSec": 9.25,
+        "label": "7am",
+        "heightFt": 2.3,
+        "periodSec": 10,
         "windDirLabel": "N",
         "windSpeedMph": 5
       },
       {
-        "label": "2am",
-        "heightFt": 2,
-        "periodSec": 9.3,
-        "windDirLabel": "N",
-        "windSpeedMph": 3
-      },
-      {
-        "label": "3am",
-        "heightFt": 2,
-        "periodSec": 9.4,
+        "label": "8am",
+        "heightFt": 2.3,
+        "periodSec": 9.9,
         "windDirLabel": "N",
         "windSpeedMph": 6
       },
       {
-        "label": "4am",
-        "heightFt": 2,
-        "periodSec": 9.45,
+        "label": "9am",
+        "heightFt": 2.4,
+        "periodSec": 9.75,
+        "windDirLabel": "N",
+        "windSpeedMph": 7
+      },
+      {
+        "label": "10am",
+        "heightFt": 2.4,
+        "periodSec": 9.65,
         "windDirLabel": "N",
         "windSpeedMph": 6
       },
       {
-        "label": "5am",
-        "heightFt": 2,
-        "periodSec": 9.5,
+        "label": "11am",
+        "heightFt": 2.4,
+        "periodSec": 9.65,
         "windDirLabel": "N",
-        "windSpeedMph": 7
+        "windSpeedMph": 6
       },
       {
-        "label": "6am",
-        "heightFt": 2.1,
-        "periodSec": 9.5,
+        "label": "12pm",
+        "heightFt": 2.4,
+        "periodSec": 9.7,
         "windDirLabel": "N",
-        "windSpeedMph": 7
+        "windSpeedMph": 8
       },
       {
-        "label": "7am",
-        "heightFt": 2.1,
-        "periodSec": 9.5,
-        "windDirLabel": "N",
+        "label": "1pm",
+        "heightFt": 2.4,
+        "periodSec": 9.65,
+        "windDirLabel": "NW",
         "windSpeedMph": 7
       }
     ]
   },
   "weather": {
     "source": "NWS gridpoint ILM",
-    "tempF": 42,
-    "conditions": "Clear",
-    "windMph": 3,
-    "windGustMph": 2,
+    "tempF": 45,
+    "conditions": "Mostly Sunny",
+    "windMph": 8,
+    "windGustMph": 5,
     "windDirLabel": "N",
-    "humidityPct": 91,
+    "humidityPct": 77,
     "rainNext6h": [
       {
-        "label": "1am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "2am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "3am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "4am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "5am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "6am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
         "label": "7am",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "8am",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "9am",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "10am",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "11am",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "12pm",
+        "pct": 0,
+        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "1pm",
         "pct": 0,
         "precipIn": 0,
         "storm": false
@@ -243,25 +243,25 @@
     }
   },
   "pressure": {
-    "current": 29.99,
+    "current": 29.98,
     "trend": "falling",
-    "trendNote": "falling 0.12 in since yesterday",
+    "trendNote": "falling 0.16 in since yesterday",
     "last24h": [
-      30.11,
-      30.1,
       30.14,
-      30.11,
+      30.09,
       30.06,
       30.05,
-      30.06,
+      30.05,
       30.02,
-      29.99
+      29.97,
+      29.97,
+      29.98
     ]
   },
   "water": {
     "tempF": 69,
     "clarity": "Fair, light stain",
-    "note": "Cape Fear discharge above normal — recent rain may reduce clarity near inlets",
+    "note": "Water clarity proxy temporarily unavailable.",
     "riverDischarge": "Above normal"
   },
   "biteScore": {
@@ -279,11 +279,11 @@
       },
       {
         "tier": "good",
-        "text": "Wind light, 3 mph N"
+        "text": "Wind light, 8 mph N"
       },
       {
         "tier": "good",
-        "text": "Outgoing tide"
+        "text": "Incoming tide"
       }
     ]
   },
@@ -291,10 +291,10 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "windMph": 13,
+      "windMph": 14,
       "windDir": "N",
       "waveFt": 2.4,
-      "score": 65,
+      "score": 63,
       "tier": "caution",
       "hourlyWind": [
         {
@@ -314,32 +314,32 @@
         },
         {
           "hour": 3,
-          "mph": 6,
+          "mph": 4,
           "dir": "N"
         },
         {
           "hour": 4,
-          "mph": 6,
+          "mph": 5,
           "dir": "N"
         },
         {
           "hour": 5,
-          "mph": 7,
+          "mph": 6,
           "dir": "N"
         },
         {
           "hour": 6,
-          "mph": 7,
+          "mph": 5,
           "dir": "N"
         },
         {
           "hour": 7,
-          "mph": 7,
+          "mph": 5,
           "dir": "N"
         },
         {
           "hour": 8,
-          "mph": 7,
+          "mph": 6,
           "dir": "N"
         },
         {
@@ -354,7 +354,7 @@
         },
         {
           "hour": 11,
-          "mph": 9,
+          "mph": 6,
           "dir": "N"
         },
         {
@@ -364,42 +364,42 @@
         },
         {
           "hour": 13,
-          "mph": 9,
-          "dir": "N"
+          "mph": 7,
+          "dir": "NW"
         },
         {
           "hour": 14,
-          "mph": 10,
+          "mph": 9,
           "dir": "NW"
         },
         {
           "hour": 15,
-          "mph": 10,
-          "dir": "N"
+          "mph": 11,
+          "dir": "NW"
         },
         {
           "hour": 16,
-          "mph": 10,
-          "dir": "N"
+          "mph": 9,
+          "dir": "NW"
         },
         {
           "hour": 17,
-          "mph": 10,
-          "dir": "N"
+          "mph": 9,
+          "dir": "NW"
         },
         {
           "hour": 18,
           "mph": 9,
-          "dir": "N"
+          "dir": "NW"
         },
         {
           "hour": 19,
           "mph": 9,
-          "dir": "N"
+          "dir": "NW"
         },
         {
           "hour": 20,
-          "mph": 9,
+          "mph": 10,
           "dir": "N"
         },
         {
@@ -409,7 +409,7 @@
         },
         {
           "hour": 22,
-          "mph": 7,
+          "mph": 9,
           "dir": "N"
         },
         {
@@ -424,8 +424,8 @@
       "day": "Sun",
       "windMph": 8,
       "windDir": "NW",
-      "waveFt": 2.3,
-      "score": 67,
+      "waveFt": 2.4,
+      "score": 66,
       "tier": "caution",
       "hourlyWind": [
         {
@@ -435,33 +435,33 @@
         },
         {
           "hour": 1,
-          "mph": 6,
-          "dir": "N"
+          "mph": 5,
+          "dir": "NW"
         },
         {
           "hour": 2,
           "mph": 5,
-          "dir": "NW"
+          "dir": "N"
         },
         {
           "hour": 3,
-          "mph": 5,
-          "dir": "NW"
+          "mph": 6,
+          "dir": "N"
         },
         {
           "hour": 4,
-          "mph": 5,
-          "dir": "NW"
+          "mph": 6,
+          "dir": "N"
         },
         {
           "hour": 5,
           "mph": 6,
-          "dir": "NW"
+          "dir": "N"
         },
         {
           "hour": 6,
-          "mph": 5,
-          "dir": "NW"
+          "mph": 6,
+          "dir": "N"
         },
         {
           "hour": 7,
@@ -470,12 +470,12 @@
         },
         {
           "hour": 8,
-          "mph": 4,
-          "dir": "NW"
+          "mph": 5,
+          "dir": "N"
         },
         {
           "hour": 9,
-          "mph": 4,
+          "mph": 5,
           "dir": "N"
         },
         {
@@ -490,22 +490,22 @@
         },
         {
           "hour": 12,
-          "mph": 5,
+          "mph": 6,
           "dir": "NW"
         },
         {
           "hour": 13,
-          "mph": 5,
-          "dir": "W"
+          "mph": 6,
+          "dir": "NW"
         },
         {
           "hour": 14,
           "mph": 5,
-          "dir": "W"
+          "dir": "NW"
         },
         {
           "hour": 15,
-          "mph": 6,
+          "mph": 4,
           "dir": "W"
         },
         {
@@ -525,28 +525,28 @@
         },
         {
           "hour": 19,
-          "mph": 8,
+          "mph": 7,
           "dir": "SW"
         },
         {
           "hour": 20,
-          "mph": 9,
+          "mph": 8,
           "dir": "SW"
         },
         {
           "hour": 21,
-          "mph": 10,
+          "mph": 7,
           "dir": "SW"
         },
         {
           "hour": 22,
-          "mph": 10,
-          "dir": "SW"
+          "mph": 7,
+          "dir": "W"
         },
         {
           "hour": 23,
-          "mph": 9,
-          "dir": "SW"
+          "mph": 7,
+          "dir": "W"
         }
       ]
     },
@@ -555,18 +555,18 @@
       "day": "Mon",
       "windMph": 9,
       "windDir": "W",
-      "waveFt": 2,
+      "waveFt": 2.1,
       "score": 70,
       "tier": "good",
       "hourlyWind": [
         {
           "hour": 0,
-          "mph": 10,
+          "mph": 6,
           "dir": "W"
         },
         {
           "hour": 1,
-          "mph": 9,
+          "mph": 7,
           "dir": "W"
         },
         {
@@ -586,7 +586,7 @@
         },
         {
           "hour": 5,
-          "mph": 9,
+          "mph": 8,
           "dir": "W"
         },
         {
@@ -606,7 +606,7 @@
         },
         {
           "hour": 9,
-          "mph": 8,
+          "mph": 7,
           "dir": "W"
         },
         {
@@ -621,13 +621,13 @@
         },
         {
           "hour": 12,
-          "mph": 9,
+          "mph": 8,
           "dir": "W"
         },
         {
           "hour": 13,
           "mph": 8,
-          "dir": "SW"
+          "dir": "W"
         },
         {
           "hour": 14,
@@ -636,22 +636,22 @@
         },
         {
           "hour": 15,
-          "mph": 8,
-          "dir": "SW"
-        },
-        {
-          "hour": 16,
           "mph": 7,
           "dir": "SW"
         },
         {
+          "hour": 16,
+          "mph": 5,
+          "dir": "SW"
+        },
+        {
           "hour": 17,
-          "mph": 6,
+          "mph": 5,
           "dir": "SW"
         },
         {
           "hour": 18,
-          "mph": 5,
+          "mph": 4,
           "dir": "SW"
         },
         {
@@ -661,23 +661,23 @@
         },
         {
           "hour": 20,
-          "mph": 4,
-          "dir": "W"
-        },
-        {
-          "hour": 21,
-          "mph": 4,
-          "dir": "NW"
-        },
-        {
-          "hour": 22,
           "mph": 3,
           "dir": "NW"
         },
         {
-          "hour": 23,
+          "hour": 21,
           "mph": 4,
-          "dir": "NW"
+          "dir": "N"
+        },
+        {
+          "hour": 22,
+          "mph": 4,
+          "dir": "N"
+        },
+        {
+          "hour": 23,
+          "mph": 2,
+          "dir": "N"
         }
       ]
     },
@@ -686,88 +686,88 @@
       "day": "Tue",
       "windMph": 8,
       "windDir": "NE",
-      "waveFt": 1.5,
+      "waveFt": 1.4,
       "score": 70,
       "tier": "good",
       "hourlyWind": [
         {
           "hour": 0,
-          "mph": 3,
-          "dir": "N"
-        },
-        {
-          "hour": 1,
-          "mph": 3,
-          "dir": "N"
-        },
-        {
-          "hour": 2,
-          "mph": 1,
-          "dir": "N"
-        },
-        {
-          "hour": 3,
-          "mph": 1,
-          "dir": "NW"
-        },
-        {
-          "hour": 4,
           "mph": 2,
           "dir": "N"
         },
         {
-          "hour": 5,
+          "hour": 1,
+          "mph": 2,
+          "dir": "NE"
+        },
+        {
+          "hour": 2,
+          "mph": 2,
+          "dir": "NE"
+        },
+        {
+          "hour": 3,
+          "mph": 2,
+          "dir": "NE"
+        },
+        {
+          "hour": 4,
           "mph": 3,
           "dir": "NE"
         },
         {
+          "hour": 5,
+          "mph": 3,
+          "dir": "E"
+        },
+        {
           "hour": 6,
-          "mph": 5,
+          "mph": 4,
           "dir": "NE"
         },
         {
           "hour": 7,
-          "mph": 5,
+          "mph": 4,
           "dir": "NE"
         },
         {
           "hour": 8,
-          "mph": 3,
+          "mph": 5,
           "dir": "NE"
         },
         {
           "hour": 9,
-          "mph": 7,
+          "mph": 5,
           "dir": "NE"
         },
         {
           "hour": 10,
-          "mph": 5,
-          "dir": "E"
+          "mph": 4,
+          "dir": "NE"
         },
         {
           "hour": 11,
-          "mph": 6,
+          "mph": 5,
           "dir": "E"
         },
         {
           "hour": 12,
-          "mph": 5,
+          "mph": 7,
           "dir": "E"
         },
         {
           "hour": 13,
-          "mph": 6,
+          "mph": 5,
           "dir": "E"
         },
         {
           "hour": 14,
-          "mph": 6,
+          "mph": 5,
           "dir": "E"
         },
         {
           "hour": 15,
-          "mph": 6,
+          "mph": 5,
           "dir": "E"
         },
         {
@@ -788,27 +788,27 @@
         {
           "hour": 19,
           "mph": 6,
-          "dir": "NE"
+          "dir": "E"
         },
         {
           "hour": 20,
-          "mph": 5,
-          "dir": "NE"
+          "mph": 7,
+          "dir": "SE"
         },
         {
           "hour": 21,
-          "mph": 6,
-          "dir": "NE"
+          "mph": 7,
+          "dir": "E"
         },
         {
           "hour": 22,
-          "mph": 5,
-          "dir": "E"
+          "mph": 8,
+          "dir": "SE"
         },
         {
           "hour": 23,
-          "mph": 7,
-          "dir": "E"
+          "mph": 10,
+          "dir": "SE"
         }
       ]
     },
@@ -817,38 +817,38 @@
       "day": "Wed",
       "windMph": 20,
       "windDir": "SE",
-      "waveFt": 6.6,
+      "waveFt": 6.7,
       "score": 5,
       "tier": "critical",
       "hourlyWind": [
         {
           "hour": 0,
-          "mph": 7,
+          "mph": 11,
           "dir": "SE"
         },
         {
           "hour": 1,
-          "mph": 9,
+          "mph": 11,
           "dir": "SE"
         },
         {
           "hour": 2,
-          "mph": 9,
+          "mph": 11,
           "dir": "SE"
         },
         {
           "hour": 3,
-          "mph": 9,
+          "mph": 11,
           "dir": "SE"
         },
         {
           "hour": 4,
-          "mph": 9,
+          "mph": 12,
           "dir": "SE"
         },
         {
           "hour": 5,
-          "mph": 10,
+          "mph": 12,
           "dir": "SE"
         },
         {
@@ -858,88 +858,88 @@
         },
         {
           "hour": 7,
-          "mph": 11,
+          "mph": 12,
           "dir": "SE"
         },
         {
           "hour": 8,
-          "mph": 13,
+          "mph": 12,
           "dir": "SE"
         },
         {
           "hour": 9,
-          "mph": 14,
+          "mph": 12,
           "dir": "SE"
         },
         {
           "hour": 10,
-          "mph": 13,
+          "mph": 12,
           "dir": "SE"
         },
         {
           "hour": 11,
-          "mph": 13,
+          "mph": 11,
           "dir": "SE"
         },
         {
           "hour": 12,
-          "mph": 16,
+          "mph": 9,
           "dir": "SE"
         },
         {
           "hour": 13,
-          "mph": 16,
+          "mph": 10,
           "dir": "SE"
         },
         {
           "hour": 14,
-          "mph": 19,
+          "mph": 10,
           "dir": "SE"
         },
         {
           "hour": 15,
-          "mph": 20,
+          "mph": 10,
           "dir": "SE"
         },
         {
           "hour": 16,
-          "mph": 19,
-          "dir": "SE"
+          "mph": 9,
+          "dir": "S"
         },
         {
           "hour": 17,
-          "mph": 17,
-          "dir": "E"
+          "mph": 8,
+          "dir": "S"
         },
         {
           "hour": 18,
-          "mph": 19,
-          "dir": "NE"
+          "mph": 6,
+          "dir": "S"
         },
         {
           "hour": 19,
-          "mph": 18,
-          "dir": "E"
+          "mph": 7,
+          "dir": "S"
         },
         {
           "hour": 20,
-          "mph": 12,
-          "dir": "E"
+          "mph": 6,
+          "dir": "S"
         },
         {
           "hour": 21,
-          "mph": 3,
+          "mph": 6,
           "dir": "SE"
         },
         {
           "hour": 22,
-          "mph": 6,
-          "dir": "SW"
+          "mph": 7,
+          "dir": "SE"
         },
         {
           "hour": 23,
-          "mph": 8,
-          "dir": "SW"
+          "mph": 7,
+          "dir": "SE"
         }
       ]
     },
@@ -948,129 +948,129 @@
       "day": "Thu",
       "windMph": 24,
       "windDir": "S",
-      "waveFt": 8.1,
+      "waveFt": 8.9,
       "score": 5,
       "tier": "critical",
       "hourlyWind": [
         {
           "hour": 0,
-          "mph": 8,
-          "dir": "SW"
+          "mph": 11,
+          "dir": "SE"
         },
         {
           "hour": 1,
-          "mph": 6,
-          "dir": "SW"
+          "mph": 12,
+          "dir": "S"
         },
         {
           "hour": 2,
-          "mph": 4,
+          "mph": 12,
           "dir": "S"
         },
         {
           "hour": 3,
-          "mph": 3,
-          "dir": "SE"
+          "mph": 12,
+          "dir": "S"
         },
         {
           "hour": 4,
-          "mph": 4,
-          "dir": "E"
+          "mph": 12,
+          "dir": "S"
         },
         {
           "hour": 5,
-          "mph": 6,
-          "dir": "SE"
+          "mph": 13,
+          "dir": "S"
         },
         {
           "hour": 6,
-          "mph": 10,
+          "mph": 14,
           "dir": "S"
         },
         {
           "hour": 7,
-          "mph": 14,
+          "mph": 16,
           "dir": "S"
         },
         {
           "hour": 8,
-          "mph": 15,
+          "mph": 16,
           "dir": "S"
         },
         {
           "hour": 9,
-          "mph": 15,
+          "mph": 17,
           "dir": "S"
         },
         {
           "hour": 10,
-          "mph": 15,
-          "dir": "S"
+          "mph": 17,
+          "dir": "SW"
         },
         {
           "hour": 11,
-          "mph": 14,
-          "dir": "S"
+          "mph": 17,
+          "dir": "SW"
         },
         {
           "hour": 12,
-          "mph": 13,
-          "dir": "S"
+          "mph": 16,
+          "dir": "SW"
         },
         {
           "hour": 13,
-          "mph": 12,
-          "dir": "S"
+          "mph": 15,
+          "dir": "SW"
         },
         {
           "hour": 14,
-          "mph": 12,
-          "dir": "S"
+          "mph": 14,
+          "dir": "SW"
         },
         {
           "hour": 15,
           "mph": 13,
-          "dir": "S"
+          "dir": "SW"
         },
         {
           "hour": 16,
-          "mph": 13,
-          "dir": "S"
+          "mph": 12,
+          "dir": "SW"
         },
         {
           "hour": 17,
-          "mph": 13,
-          "dir": "S"
+          "mph": 11,
+          "dir": "SW"
         },
         {
           "hour": 18,
-          "mph": 13,
-          "dir": "S"
+          "mph": 11,
+          "dir": "SW"
         },
         {
           "hour": 19,
-          "mph": 14,
-          "dir": "S"
+          "mph": 10,
+          "dir": "SW"
         },
         {
           "hour": 20,
-          "mph": 14,
-          "dir": "S"
+          "mph": 9,
+          "dir": "SW"
         },
         {
           "hour": 21,
-          "mph": 14,
-          "dir": "S"
+          "mph": 7,
+          "dir": "SW"
         },
         {
           "hour": 22,
-          "mph": 14,
-          "dir": "S"
+          "mph": 7,
+          "dir": "W"
         },
         {
           "hour": 23,
-          "mph": 16,
-          "dir": "S"
+          "mph": 8,
+          "dir": "W"
         }
       ]
     },
@@ -1079,129 +1079,129 @@
       "day": "Fri",
       "windMph": 16,
       "windDir": "W",
-      "waveFt": 5.9,
-      "score": 7,
+      "waveFt": 6.3,
+      "score": 5,
       "tier": "critical",
       "hourlyWind": [
         {
           "hour": 0,
-          "mph": 18,
-          "dir": "S"
+          "mph": 11,
+          "dir": "W"
         },
         {
           "hour": 1,
-          "mph": 19,
-          "dir": "SW"
+          "mph": 13,
+          "dir": "W"
         },
         {
           "hour": 2,
-          "mph": 16,
-          "dir": "SW"
+          "mph": 14,
+          "dir": "W"
         },
         {
           "hour": 3,
-          "mph": 14,
-          "dir": "SW"
+          "mph": 13,
+          "dir": "W"
         },
         {
           "hour": 4,
-          "mph": 14,
+          "mph": 12,
           "dir": "W"
         },
         {
           "hour": 5,
-          "mph": 14,
-          "dir": "W"
+          "mph": 11,
+          "dir": "NW"
         },
         {
           "hour": 6,
-          "mph": 14,
-          "dir": "W"
-        },
-        {
-          "hour": 7,
-          "mph": 14,
-          "dir": "W"
-        },
-        {
-          "hour": 8,
-          "mph": 13,
-          "dir": "W"
-        },
-        {
-          "hour": 9,
-          "mph": 12,
-          "dir": "W"
-        },
-        {
-          "hour": 10,
-          "mph": 12,
-          "dir": "W"
-        },
-        {
-          "hour": 11,
-          "mph": 12,
-          "dir": "W"
-        },
-        {
-          "hour": 12,
-          "mph": 13,
-          "dir": "W"
-        },
-        {
-          "hour": 13,
-          "mph": 13,
-          "dir": "W"
-        },
-        {
-          "hour": 14,
-          "mph": 11,
-          "dir": "W"
-        },
-        {
-          "hour": 15,
-          "mph": 11,
-          "dir": "NW"
-        },
-        {
-          "hour": 16,
-          "mph": 12,
-          "dir": "NW"
-        },
-        {
-          "hour": 17,
-          "mph": 13,
-          "dir": "NW"
-        },
-        {
-          "hour": 18,
-          "mph": 12,
-          "dir": "NW"
-        },
-        {
-          "hour": 19,
-          "mph": 11,
-          "dir": "NW"
-        },
-        {
-          "hour": 20,
           "mph": 10,
           "dir": "NW"
         },
         {
-          "hour": 21,
+          "hour": 7,
+          "mph": 10,
+          "dir": "NW"
+        },
+        {
+          "hour": 8,
+          "mph": 10,
+          "dir": "NW"
+        },
+        {
+          "hour": 9,
+          "mph": 10,
+          "dir": "NW"
+        },
+        {
+          "hour": 10,
+          "mph": 10,
+          "dir": "NW"
+        },
+        {
+          "hour": 11,
+          "mph": 10,
+          "dir": "NW"
+        },
+        {
+          "hour": 12,
           "mph": 9,
           "dir": "NW"
         },
         {
-          "hour": 22,
+          "hour": 13,
           "mph": 9,
-          "dir": "N"
+          "dir": "NW"
+        },
+        {
+          "hour": 14,
+          "mph": 8,
+          "dir": "NW"
+        },
+        {
+          "hour": 15,
+          "mph": 8,
+          "dir": "W"
+        },
+        {
+          "hour": 16,
+          "mph": 8,
+          "dir": "W"
+        },
+        {
+          "hour": 17,
+          "mph": 7,
+          "dir": "W"
+        },
+        {
+          "hour": 18,
+          "mph": 7,
+          "dir": "W"
+        },
+        {
+          "hour": 19,
+          "mph": 6,
+          "dir": "W"
+        },
+        {
+          "hour": 20,
+          "mph": 6,
+          "dir": "W"
+        },
+        {
+          "hour": 21,
+          "mph": 6,
+          "dir": "W"
+        },
+        {
+          "hour": 22,
+          "mph": 6,
+          "dir": "W"
         },
         {
           "hour": 23,
-          "mph": 9,
-          "dir": "N"
+          "mph": 6,
+          "dir": "W"
         }
       ]
     }
