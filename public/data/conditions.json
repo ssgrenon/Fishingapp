@@ -4,7 +4,7 @@
     "lat": 33.9107,
     "lon": -78.1653
   },
-  "updated": "2026-12-19T18:48:55.617Z",
+  "updated": "2026-12-19T21:57:48.211Z",
   "isSample": false,
   "tide": {
     "station": "8659182",
@@ -61,11 +61,6 @@
     ],
     "next": [
       {
-        "type": "High",
-        "time": "2026-12-19T19:45:00.000Z",
-        "heightFt": 4.2
-      },
-      {
         "type": "Low",
         "time": "2026-12-20T02:07:00.000Z",
         "heightFt": 0
@@ -74,6 +69,11 @@
         "type": "High",
         "time": "2026-12-20T08:20:00.000Z",
         "heightFt": 5
+      },
+      {
+        "type": "Low",
+        "time": "2026-12-20T14:56:00.000Z",
+        "heightFt": 0.4
       }
     ],
     "thresholds": {
@@ -96,12 +96,12 @@
   "solunar": {
     "majors": [
       {
-        "start": "2026-12-19T11:54:00.617Z",
-        "end": "2026-12-19T13:54:00.617Z"
+        "start": "2026-12-19T11:54:00.211Z",
+        "end": "2026-12-19T13:54:00.211Z"
       },
       {
-        "start": "2026-12-20T00:24:00.617Z",
-        "end": "2026-12-20T02:24:00.617Z"
+        "start": "2026-12-20T00:24:00.211Z",
+        "end": "2026-12-20T02:24:00.211Z"
       }
     ],
     "minors": [
@@ -121,13 +121,13 @@
     "source": "NDBC SSBN7 Sunset Beach Nearshore Waves",
     "current": {
       "heightFt": 1.6,
-      "periodSec": 9,
+      "periodSec": 10,
       "direction": "SE",
       "chop": "Light",
-      "swellHeightFt": 2.2,
-      "swellPeriodSec": 8.35,
+      "swellHeightFt": 2.1,
+      "swellPeriodSec": 8.2,
       "swellDirection": "SE",
-      "windWaveHeightFt": 0.1
+      "windWaveHeightFt": 0.7
     },
     "thresholds": {
       "calmMaxFt": 2.1,
@@ -135,105 +135,79 @@
     },
     "next6h": [
       {
-        "label": "11am",
-        "heightFt": 2.4,
-        "periodSec": 9.65,
-        "windDirLabel": "N",
-        "windSpeedMph": 6
-      },
-      {
-        "label": "12pm",
-        "heightFt": 2.4,
-        "periodSec": 9.7,
-        "windDirLabel": "NW",
-        "windSpeedMph": 7
-      },
-      {
-        "label": "1pm",
-        "heightFt": 2.4,
-        "periodSec": 9.65,
-        "windDirLabel": "NW",
-        "windSpeedMph": 9
-      },
-      {
         "label": "2pm",
         "heightFt": 2.4,
-        "periodSec": 9.5,
-        "windDirLabel": "NW",
-        "windSpeedMph": 8
+        "periodSec": 9.5
       },
       {
         "label": "3pm",
         "heightFt": 2.4,
-        "periodSec": 9.3,
-        "windDirLabel": "NW",
-        "windSpeedMph": 9
+        "periodSec": 9.3
       },
       {
         "label": "4pm",
         "heightFt": 2.4,
-        "periodSec": 9.05,
-        "windDirLabel": "N",
-        "windSpeedMph": 9
+        "periodSec": 9.05
       },
       {
         "label": "5pm",
         "heightFt": 2.4,
-        "periodSec": 8.75,
-        "windDirLabel": "N",
-        "windSpeedMph": 8
+        "periodSec": 8.75
+      },
+      {
+        "label": "6pm",
+        "heightFt": 2.4,
+        "periodSec": 8.4
+      },
+      {
+        "label": "7pm",
+        "heightFt": 2.4,
+        "periodSec": 8.15
+      },
+      {
+        "label": "8pm",
+        "heightFt": 2.4,
+        "periodSec": 7.95
       }
     ]
   },
   "weather": {
     "source": "NWS gridpoint ILM",
-    "tempF": 52,
+    "tempF": 51,
     "conditions": "Sunny",
-    "windMph": 9,
+    "windMph": 13,
     "windGustMph": 13,
-    "windDirLabel": "N",
-    "humidityPct": 61,
+    "windDirLabel": "NW",
+    "humidityPct": 65,
     "rainNext6h": [
-      {
-        "label": "11am",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "12pm",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "1pm",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "2pm",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "3pm",
-        "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
       {
         "label": "4pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
         "label": "5pm",
         "pct": 0,
-        "precipIn": 0,
+        "storm": false
+      },
+      {
+        "label": "6pm",
+        "pct": 0,
+        "storm": false
+      },
+      {
+        "label": "7pm",
+        "pct": 0,
+        "storm": false
+      },
+      {
+        "label": "8pm",
+        "pct": 0,
+        "storm": false
+      },
+      {
+        "label": "9pm",
+        "pct": 0,
         "storm": false
       }
     ],
@@ -243,26 +217,26 @@
     }
   },
   "pressure": {
-    "current": 29.94,
+    "current": 29.93,
     "trend": "falling",
-    "trendNote": "falling 0.14 in since yesterday",
+    "trendNote": "falling 0.13 in since yesterday",
     "last24h": [
-      30.08,
       30.06,
       30.06,
       30.06,
       30.01,
-      29.98,
+      29.97,
       29.98,
       29.97,
-      29.94
+      29.94,
+      29.93
     ]
   },
   "water": {
     "tempF": 69,
-    "clarity": "Fair, light stain",
-    "note": "Water clarity proxy temporarily unavailable.",
-    "riverDischarge": "Above normal"
+    "clarity": "Fair to good",
+    "note": "Cape Fear discharge near normal",
+    "riverDischarge": "Normal"
   },
   "biteScore": {
     "value": 74,
@@ -279,11 +253,11 @@
       },
       {
         "tier": "good",
-        "text": "Wind light, 9 mph N"
+        "text": "Wind light, 13 mph NW"
       },
       {
         "tier": "good",
-        "text": "Incoming tide"
+        "text": "Outgoing tide"
       }
     ]
   },
