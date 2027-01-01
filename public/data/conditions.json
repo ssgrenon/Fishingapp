@@ -4,7 +4,7 @@
     "lat": 33.9107,
     "lon": -78.1653
   },
-  "updated": "2027-01-01T10:51:46.028Z",
+  "updated": "2027-01-01T18:47:11.156Z",
   "isSample": false,
   "tide": {
     "station": "8659182",
@@ -61,11 +61,6 @@
     ],
     "next": [
       {
-        "type": "Low",
-        "time": "2027-01-01T13:30:00.000Z",
-        "heightFt": 0.6
-      },
-      {
         "type": "High",
         "time": "2027-01-01T19:19:00.000Z",
         "heightFt": 3.9
@@ -74,6 +69,11 @@
         "type": "Low",
         "time": "2027-01-02T01:48:00.000Z",
         "heightFt": 0.2
+      },
+      {
+        "type": "High",
+        "time": "2027-01-02T08:05:00.000Z",
+        "heightFt": 4.6
       }
     ],
     "thresholds": {
@@ -96,12 +96,12 @@
   "solunar": {
     "majors": [
       {
-        "start": "2027-01-01T11:12:00.028Z",
-        "end": "2027-01-01T13:12:00.028Z"
+        "start": "2027-01-01T11:12:00.156Z",
+        "end": "2027-01-01T13:12:00.156Z"
       },
       {
-        "start": "2027-01-01T23:42:00.028Z",
-        "end": "2027-01-02T01:42:00.028Z"
+        "start": "2027-01-01T23:42:00.156Z",
+        "end": "2027-01-02T01:42:00.156Z"
       }
     ],
     "minors": [
@@ -120,14 +120,14 @@
   "waves": {
     "source": "NDBC SSBN7 Sunset Beach Nearshore Waves",
     "current": {
-      "heightFt": 1.3,
+      "heightFt": 1.6,
       "periodSec": 11,
       "direction": "SE",
       "chop": "Light",
-      "swellHeightFt": 1.2,
-      "swellPeriodSec": 7.85,
+      "swellHeightFt": 1.4,
+      "swellPeriodSec": 8.4,
       "swellDirection": "E",
-      "windWaveHeightFt": 0.6
+      "windWaveHeightFt": 0
     },
     "thresholds": {
       "calmMaxFt": 2.1,
@@ -135,105 +135,79 @@
     },
     "next6h": [
       {
-        "label": "3am",
-        "heightFt": 1.7,
-        "periodSec": 6.95,
-        "windDirLabel": "N",
-        "windSpeedMph": 4
+        "label": "11am",
+        "heightFt": 1.8,
+        "periodSec": 8.1
       },
       {
-        "label": "4am",
+        "label": "12pm",
         "heightFt": 1.7,
-        "periodSec": 7.1,
-        "windDirLabel": "N",
-        "windSpeedMph": 4
+        "periodSec": 8.2
       },
       {
-        "label": "5am",
+        "label": "1pm",
         "heightFt": 1.7,
-        "periodSec": 7.2,
-        "windDirLabel": "N",
-        "windSpeedMph": 7
+        "periodSec": 8.35
       },
       {
-        "label": "6am",
+        "label": "2pm",
         "heightFt": 1.7,
-        "periodSec": 7.3,
-        "windDirLabel": "N",
-        "windSpeedMph": 7
+        "periodSec": 8.45
       },
       {
-        "label": "7am",
+        "label": "3pm",
         "heightFt": 1.7,
-        "periodSec": 7.45,
-        "windDirLabel": "N",
-        "windSpeedMph": 8
+        "periodSec": 8.55
       },
       {
-        "label": "8am",
+        "label": "4pm",
         "heightFt": 1.7,
-        "periodSec": 7.6,
-        "windDirLabel": "N",
-        "windSpeedMph": 8
+        "periodSec": 8.65
       },
       {
-        "label": "9am",
+        "label": "5pm",
         "heightFt": 1.7,
-        "periodSec": 7.75,
-        "windDirLabel": "N",
-        "windSpeedMph": 8
+        "periodSec": 8.75
       }
     ]
   },
   "weather": {
     "source": "NWS gridpoint ILM",
-    "tempF": 37,
-    "conditions": "Clear",
+    "tempF": 46,
+    "conditions": "Mostly Sunny",
     "windMph": 7,
-    "windGustMph": 12,
+    "windGustMph": 9,
     "windDirLabel": "N",
-    "humidityPct": 73,
+    "humidityPct": 56,
     "rainNext6h": [
       {
-        "label": "3am",
+        "label": "12pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
-        "label": "4am",
+        "label": "1pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
-        "label": "5am",
+        "label": "2pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
-        "label": "6am",
+        "label": "3pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
-        "label": "7am",
+        "label": "4pm",
         "pct": 0,
-        "precipIn": 0,
         "storm": false
       },
       {
-        "label": "8am",
+        "label": "5pm",
         "pct": 0,
-        "precipIn": 0,
-        "storm": false
-      },
-      {
-        "label": "9am",
-        "pct": 0,
-        "precipIn": 0,
         "storm": false
       }
     ],
@@ -244,17 +218,17 @@
   },
   "pressure": {
     "current": 30.22,
-    "trend": "rising",
-    "trendNote": "rising 0.04 in since yesterday",
+    "trend": "steady",
+    "trendNote": "steady 0.00 in since yesterday",
     "last24h": [
-      30.18,
-      30.25,
-      30.26,
-      30.2,
-      30.23,
-      30.25,
+      30.22,
+      30.22,
+      30.24,
       30.26,
       30.24,
+      30.21,
+      30.25,
+      30.28,
       30.22
     ]
   },
@@ -271,7 +245,7 @@
     "reasons": [
       {
         "tier": "good",
-        "text": "Pressure rising"
+        "text": "Pressure steady"
       },
       {
         "tier": "good",
@@ -283,7 +257,7 @@
       },
       {
         "tier": "good",
-        "text": "Outgoing tide"
+        "text": "Incoming tide"
       }
     ]
   },
@@ -291,9 +265,9 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "windMph": 8,
-      "windDir": "N",
-      "waveFt": 1.7,
+      "windMph": 7,
+      "windDir": "NW",
+      "waveFt": 1.8,
       "score": 70,
       "tier": "good",
       "hourlyWind": [
@@ -424,7 +398,7 @@
       "day": "Sat",
       "windMph": 9,
       "windDir": "NW",
-      "waveFt": 1.6,
+      "waveFt": 1.7,
       "score": 70,
       "tier": "good",
       "hourlyWind": [
@@ -553,11 +527,11 @@
     {
       "date": "2027-01-03",
       "day": "Sun",
-      "windMph": 12,
+      "windMph": 13,
       "windDir": "N",
       "waveFt": 2,
-      "score": 70,
-      "tier": "good",
+      "score": 69,
+      "tier": "caution",
       "hourlyWind": [
         {
           "hour": 0,
@@ -685,9 +659,9 @@
       "date": "2027-01-04",
       "day": "Mon",
       "windMph": 12,
-      "windDir": "NE",
-      "waveFt": 2.4,
-      "score": 66,
+      "windDir": "N",
+      "waveFt": 2.8,
+      "score": 60,
       "tier": "caution",
       "hourlyWind": [
         {
@@ -815,10 +789,10 @@
     {
       "date": "2027-01-05",
       "day": "Tue",
-      "windMph": 9,
+      "windMph": 12,
       "windDir": "NE",
-      "waveFt": 2.6,
-      "score": 63,
+      "waveFt": 2.8,
+      "score": 60,
       "tier": "caution",
       "hourlyWind": [
         {
@@ -948,8 +922,8 @@
       "day": "Wed",
       "windMph": 9,
       "windDir": "NE",
-      "waveFt": 2.6,
-      "score": 62,
+      "waveFt": 3.1,
+      "score": 54,
       "tier": "caution",
       "hourlyWind": [
         {
@@ -1077,10 +1051,10 @@
     {
       "date": "2027-01-07",
       "day": "Thu",
-      "windMph": 10,
+      "windMph": 9,
       "windDir": "N",
-      "waveFt": 3,
-      "score": 57,
+      "waveFt": 2.4,
+      "score": 66,
       "tier": "caution",
       "hourlyWind": [
         {
